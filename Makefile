@@ -21,6 +21,7 @@ ifeq ($(OS),Windows_NT)
     MKDIR_DATA = cmd /C "if not exist $(DATA_DIR) mkdir $(DATA_DIR)"
 else
     LDFLAGS += -lpthread -ldl
+    LDFLAGS += -lcurl
     RM = rm -rf $(BIN_DIR)
     MKDIR_BIN = mkdir -p $(BIN_DIR)
     MKDIR_DATA = mkdir -p $(DATA_DIR)

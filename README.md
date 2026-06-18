@@ -130,6 +130,34 @@ bin\test.exe
 mingw32-make clean
 ```
 
+## Deployment & PR
+
+To meet the course requirements you should publish the web wrapper and provide a public URL (Vercel recommended). Steps to push and create a PR:
+
+```powershell
+git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+git push -u origin remove-style-and-quality
+# Then open a Pull Request on GitHub or use `gh pr create`
+```
+
+To deploy the web wrapper on Vercel (example):
+
+```bash
+# From project root, ensure vercel CLI is installed and configured
+vercel --prod
+```
+
+Note: The C backend uses `curl` by default; we added optional `libcurl` support. To build with libcurl on Unix-like systems ensure `libcurl` is installed and then run `make` (Makefile links `-lcurl`).
+
+## Auto-learning feature (special)
+
+This project includes an optional "auto-learn" capability: when enabled the backend attempts to extract aligned single-word pairs from successful translations and store them in the local `vocabulary` table so future translations improve.
+
+- Enable by environment variable: `AUTO_LEARN=1` or by passing `--auto-learn` to the CLI.
+- The CLI JSON output includes `auto_learn_enabled: true` when enabled.
+
+The feature is intentionally conservative (simple token alignment) and can be disabled.
+
 ### Linux / macOS (GCC)
 
 ```bash
@@ -188,6 +216,12 @@ Le fichier `data/local.db` est généré automatiquement à la première exécut
 - [ ] Vidéo de démo (5–10 min)
 - [ ] Documentation technique complète
 
+Current status: most technical deliverables are implemented locally. To finalize the submission you should:
+
+- Push the branch `remove-style-and-quality` to your GitHub remote and open a PR (see `deploy/create_pr.sh`).
+- Deploy the `web/` wrapper to Vercel (or another host) and paste the public URL here.
+- Record and upload the demo video and paste the link here.
+
 ## Contact
 
 **Supervision:** Prof. Chafik Boulealam (ch.boulealam@esisa.ac.ma)
@@ -245,3 +279,62 @@ node server.js
 ```
 
 Le wrapper appelle le binaire `bin/app` en mode `--force-demo` par défaut pour la démo locale.
+
+## Added demo & testing helpers (project enhancements)
+
+- Interactive web demo: `web/index.html` now includes a language selector and an offline fallback using `data/local_dictionary.jsonl` served by `web/server.js` at `/local-dictionary`.
+- Demo CLI wrappers: `scripts/run_demo_cli.sh` and `scripts/run_demo_cli.ps1` launch the compiled binary in demo mode with auto-learn enabled.
+- Sample sentences: `data/sample_sentences.txt` contains ready-made test phrases for quick demos.
+- Tests: use `make test` or `mingw32-make test` to run the included unit tests.
+
+Quick commands:
+
+```bash
+# Build
+make
+
+# Run web demo (from project root)
+cd web
+npm install
+node server.js
+
+# Or run CLI demo wrapper (Unix)
+./scripts/run_demo_cli.sh
+
+# Run tests
+make test
+```
+
+## Supported languages (demo/offline)
+
+The demo includes a local dictionary and offline fallback. The following languages are supported by the bundled `data/local_dictionary.jsonl` and exposed by the demo web UI:
+
+- francais
+- spanish
+- deutsch
+- italiano
+- arabe
+- portuguese
+- russian
+- chinese
+- japanese
+- korean
+- hindi
+- turkish
+- dutch
+- swedish
+- polish
+- greek
+- vietnamese
+- thai
+- hebrew
+- farsi
+- bengali
+- urdu
+- norwegian
+- finnish
+- hungarian
+- romanian
+- indonesian
+
+You can view the full list in the running demo at `/languages` (e.g. http://localhost:3000/languages).

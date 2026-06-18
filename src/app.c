@@ -7,6 +7,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
+#include <ctype.h>
 #ifdef _WIN32
 #include <windows.h>
 #endif
@@ -40,6 +41,134 @@ static int read_line(const char *prompt, char *buffer, unsigned int size) {
 
     trim_newline(buffer);
     return 1;
+}
+
+/* Read supported languages from JSONL files and let the user pick one.
+ * Returns 1 on success and fills `out` with the chosen language.
+ */
+static int pick_language(char *out, size_t out_size) {
+    const char *files[] = { "data/local_dictionary.jsonl", "data/vocabulary.jsonl" };
+    const int max_files = sizeof files / sizeof files[0];
+    const int max_langs = 128;
+    char *langs[max_langs];
+    int langs_len = 0;
+
+    for (int f = 0; f < max_files; f++) {
+        FILE *fp = fopen(files[f], "r");
+        if (!fp) continue;
+        char line[1024];
+        while (fgets(line, sizeof line, fp) != NULL) {
+            cJSON *root = cJSON_Parse(line);
+            if (!root) continue;
+            cJSON *lang = cJSON_GetObjectItem(root, "lang");
+            if (lang && cJSON_IsString(lang)) {
+                // lower-case normalize
+                char low[128];
+                size_t i;
+                for (i = 0; i + 1 < sizeof low && lang->valuestring[i]; i++) low[i] = (char)tolower((unsigned char)lang->valuestring[i]);
+                low[i] = '\0';
+                // check uniqueness
+                int found = 0;
+                for (int k = 0; k < langs_len; k++) {
+                    if (strcmp(langs[k], low) == 0) { found = 1; break; }
+                }
+                if (!found && langs_len < max_langs) {
+                    langs[langs_len] = malloc(strlen(low) + 1);
+                    if (langs[langs_len]) strcpy(langs[langs_len], low);
+                    langs_len++;
+                }
+            }
+            cJSON_Delete(root);
+        }
+        fclose(fp);
+    }
+
+    if (langs_len == 0) return 0;
+
+    // sort languages
+    qsort(langs, langs_len, sizeof(char*), (int (*)(const void*, const void*)) strcmp);
+
+    printf("\nLangues disponibles:\n");
+    for (int i = 0; i < langs_len; i++) {
+        printf("%2d. %s\n", i+1, langs[i]);
+    }
+
+    char choice[128];
+    if (!read_line("Choix (numero ou nom): ", choice, sizeof choice)) {
+        for (int i = 0; i < langs_len; i++) free(langs[i]);
+        return 0;
+    }
+
+    // try parse number
+    int idx = 0;
+    if (sscanf(choice, "%d", &idx) == 1 && idx >= 1 && idx <= langs_len) {
+        strncpy(out, langs[idx-1], out_size-1);
+        out[out_size-1] = '\0';
+        for (int i = 0; i < langs_len; i++) free(langs[i]);
+        return 1;
+    }
+
+    // otherwise match by name (case-insensitive)
+    for (int i = 0; i < langs_len; i++) {
+        if (strcmp(langs[i], choice) == 0) {
+            strncpy(out, langs[i], out_size-1);
+            out[out_size-1] = '\0';
+            for (int j = 0; j < langs_len; j++) free(langs[j]);
+            return 1;
+        }
+    }
+
+    // no match
+    fprintf(stderr, "Langue invalide.\n");
+    for (int i = 0; i < langs_len; i++) free(langs[i]);
+    return 0;
+}
+
+/* Print the supported languages list (read-only) without prompting. */
+static void print_supported_languages(void) {
+    const char *files[] = { "data/local_dictionary.jsonl", "data/vocabulary.jsonl" };
+    const int max_files = sizeof files / sizeof files[0];
+    const int max_langs = 128;
+    char *langs[max_langs];
+    int langs_len = 0;
+
+    for (int f = 0; f < max_files; f++) {
+        FILE *fp = fopen(files[f], "r");
+        if (!fp) continue;
+        char line[1024];
+        while (fgets(line, sizeof line, fp) != NULL) {
+            cJSON *root = cJSON_Parse(line);
+            if (!root) continue;
+            cJSON *lang = cJSON_GetObjectItem(root, "lang");
+            if (lang && cJSON_IsString(lang)) {
+                char low[128];
+                size_t i;
+                for (i = 0; i + 1 < sizeof low && lang->valuestring[i]; i++) low[i] = (char)tolower((unsigned char)lang->valuestring[i]);
+                low[i] = '\0';
+                int found = 0;
+                for (int k = 0; k < langs_len; k++) {
+                    if (strcmp(langs[k], low) == 0) { found = 1; break; }
+                }
+                if (!found && langs_len < max_langs) {
+                    langs[langs_len] = malloc(strlen(low) + 1);
+                    if (langs[langs_len]) strcpy(langs[langs_len], low);
+                    langs_len++;
+                }
+            }
+            cJSON_Delete(root);
+        }
+        fclose(fp);
+    }
+
+    if (langs_len == 0) return;
+
+    qsort(langs, langs_len, sizeof(char*), (int (*)(const void*, const void*)) strcmp);
+
+    printf("\nLangues supportees:\n");
+    for (int i = 0; i < langs_len; i++) {
+        printf("%2d. %s\n", i+1, langs[i]);
+        free(langs[i]);
+    }
 }
 
 // Style selection removed: translations are plain text only.
@@ -119,13 +248,10 @@ void run_app(void) {
                     break;
                 }
 
-                if (!read_line("Langue cible (ex: francais, anglais): ", language, sizeof language)) {
-                    puts("Langue invalide.");
-                    break;
-                }
-
-                if (strlen(language) == 0) {
-                    puts("La langue ne peut pas etre vide.");
+                /* Show full supported languages list first (user requested) */
+                print_supported_languages();
+                if (!pick_language(language, sizeof language)) {
+                    puts("Langue invalide ou aucune langue disponible.");
                     break;
                 }
 
@@ -133,9 +259,12 @@ void run_app(void) {
                     puts("Echec de la traduction.");
                     break;
                 }
-                printf("Texte source: %s\n", text);
-                printf("Langue cible: %s\n", language);
-                printf("Traduction: %s\n\n", translated);
+                printf("\n=== Traduction (immédiate) ===\n");
+                printf("Source : %s\n", text);
+                printf("Cible  : %s\n", language);
+                printf("Result : %s\n", translated);
+                printf("=============================\n\n");
+                /* Still save to DB but translation is shown immediately above */
                 puts("Traduction sauvegardee en base de donnees.");
                 break;
 
@@ -162,9 +291,36 @@ int run_cli(int argc, char *argv[]) {
             argc -= 2;
             continue;
         }
+        if (strcmp(argv[argi], "--provider") == 0 && argi + 1 < argc) {
+            mode_override = argv[argi + 1];
+            for (int j = argi; j + 2 <= argc; j++) argv[j] = argv[j + 2];
+            argc -= 2;
+            continue;
+        }
+        if (strcmp(argv[argi], "--dict-only") == 0) {
+#ifdef _WIN32
+            _putenv("DICT_ONLY=1");
+#else
+            setenv("DICT_ONLY", "1", 1);
+#endif
+            for (int j = argi; j + 1 <= argc; j++) argv[j] = argv[j + 1];
+            argc -= 1;
+            continue;
+        }
         if (strcmp(argv[argi], "--force-demo") == 0) {
             force_demo = 1;
             // remove this arg
+            for (int j = argi; j + 1 <= argc; j++) argv[j] = argv[j + 1];
+            argc -= 1;
+            continue;
+        }
+        if (strcmp(argv[argi], "--auto-learn") == 0) {
+            // enable AUTO_LEARN via env
+#ifdef _WIN32
+            _putenv("AUTO_LEARN=1");
+#else
+            setenv("AUTO_LEARN", "1", 1);
+#endif
             for (int j = argi; j + 1 <= argc; j++) argv[j] = argv[j + 1];
             argc -= 1;
             continue;
@@ -195,6 +351,12 @@ int run_cli(int argc, char *argv[]) {
         fprintf(stderr, "Usage: %s [--mode MODE] --translate \"text\" \"language\"\n", argv[0]);
         return 1;
     }
+
+#ifdef _WIN32
+    /* Ensure console uses UTF-8 for single-shot CLI output as well */
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
+#endif
 
     const char *text = argv[2];
     const char *language = argv[3];
@@ -244,6 +406,9 @@ int run_cli(int argc, char *argv[]) {
     cJSON_AddStringToObject(root, "translation", translated);
     /* Include quality metric computed by translator (0.0 - 1.0) */
     cJSON_AddNumberToObject(root, "quality", get_last_translation_confidence());
+    /* Indicate whether the backend learned any vocabulary (readable by callers). */
+    const char *auto_learn = getenv("AUTO_LEARN");
+    cJSON_AddBoolToObject(root, "auto_learn_enabled", auto_learn && strcmp(auto_learn, "1") == 0);
 
     char *json_str = cJSON_PrintUnformatted(root);
     printf("%s\n", json_str);

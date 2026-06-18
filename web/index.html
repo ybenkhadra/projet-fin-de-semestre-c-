@@ -10,31 +10,199 @@
   <h1>Assistant de traduction — Demo</h1>
   <form id="f">
     <label>Texte <textarea id="text" rows="3" cols="60">Hello world</textarea></label>
-    <label>Langue <input id="language" value="francais"></label>
+    <label>Langue
+      <select id="language">
+        <option value="francais">francais</option>
+        <option value="spanish">spanish</option>
+        <option value="deutsch">deutsch</option>
+        <option value="italiano">italiano</option>
+        <option value="arabe">arabe</option>
+        <option value="portuguese">portuguese</option>
+        <option value="russian">russian</option>
+        <option value="chinese">chinese</option>
+        <option value="japanese">japanese</option>
+        <option value="korean">korean</option>
+        <option value="hindi">hindi</option>
+        <option value="turkish">turkish</option>
+        <option value="dutch">dutch</option>
+        <option value="swedish">swedish</option>
+        <option value="polish">polish</option>
+        <option value="greek">greek</option>
+        <option value="vietnamese">vietnamese</option>
+        <option value="thai">thai</option>
+        <option value="hebrew">hebrew</option>
+        <option value="farsi">farsi</option>
+        <option value="bengali">bengali</option>
+        <option value="urdu">urdu</option>
+        <option value="norwegian">norwegian</option>
+        <option value="finnish">finnish</option>
+        <option value="hungarian">hungarian</option>
+        <option value="romanian">romanian</option>
+        <option value="indonesian">indonesian</option>
+      </select>
+    </label>
     <!-- Style selection removed: translations are single contextual output -->
     <button type="submit">Traduire (demo)</button>
   </form>
+  <div id="lang-buttons-container" style="margin-top:.5rem;display:none">
+    <small>Tap a language to translate the selected phrase:</small>
+    <div id="lang-buttons" style="margin-top:.4rem;display:flex;flex-wrap:wrap;gap:.3rem"></div>
+  </div>
+  <div id="samples-container" style="margin-top:.6rem;display:none">
+    <label style="display:block;margin-bottom:.3rem">Sample phrases
+      <select id="sample-select" style="min-width:240px;padding:.25rem;border-radius:4px;border:1px solid #ccc"></select>
+      <button id="use-sample" type="button" style="margin-left:.5rem;padding:.25rem .5rem;border-radius:4px">Use</button>
+    </label>
+  </div>
   <pre id="out" style="background:#f5f5f5;padding:1rem;margin-top:1rem"></pre>
 
+  <section style="margin-top:1rem">
+    <strong>Supported languages:</strong>
+    <div id="langs" style="background:#f0f8ff;padding:.5rem;margin-top:.5rem;border-radius:4px"></div>
+  </section>
+
   <script>
-  document.getElementById('f').addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const text = document.getElementById('text').value;
-    const language = document.getElementById('language').value;
-    // style removed
-    document.getElementById('out').textContent = 'Envoi...';
+  (async function(){
+    // Load local dictionary on startup for offline fallback
+    let localDict = [];
     try {
-      const r = await fetch('/translate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text, language })
-      });
-      const j = await r.json();
-      document.getElementById('out').textContent = JSON.stringify(j, null, 2);
+      const resp = await fetch('/local-dictionary');
+      const j = await resp.json();
+      if (j && j.entries) localDict = j.entries;
     } catch (err) {
-      document.getElementById('out').textContent = 'Erreur: '+err.message;
+      // ignore
     }
-  });
+
+    // Load languages list
+    let supported = [];
+    try {
+      const r = await fetch('/languages');
+      if (r.ok) {
+        const j = await r.json();
+        supported = j.languages || [];
+      }
+    } catch (e) {}
+
+    const langsDiv = document.getElementById('langs');
+    if (supported.length > 0) {
+      const items = supported.map(l => {
+        const flag = langFlags && langFlags[l] ? (langFlags[l] + ' ') : '';
+        return `<span style="margin-right:.6rem">${flag}${l}</span>`;
+      }).join('');
+      langsDiv.innerHTML = `<strong>${supported.length} languages:</strong> ` + items;
+    } else {
+      langsDiv.textContent = 'No languages available.';
+    }
+
+    // language → flag emoji map
+    const langFlags = {
+      francais: '🇫🇷', spanish: '🇪🇸', deutsch: '🇩🇪', italiano: '🇮🇹', arabe: '🇸🇦',
+      portuguese: '🇵🇹', russian: '🇷🇺', chinese: '🇨🇳', japanese: '🇯🇵', korean: '🇰🇷',
+      hindi: '🇮🇳', turkish: '🇹🇷', dutch: '🇳🇱', swedish: '🇸🇪', polish: '🇵🇱',
+      greek: '🇬🇷', vietnamese: '🇻🇳', thai: '🇹🇭', hebrew: '🇮🇱', farsi: '🇮🇷',
+      bengali: '🇧🇩', urdu: '🇵🇰', norwegian: '🇳🇴', finnish: '🇫🇮', hungarian: '🇭🇺',
+      romanian: '🇷🇴', indonesian: '🇮🇩'
+    };
+
+    // populate language selector (if empty) and create quick buttons
+    const sel = document.getElementById('language');
+    sel.innerHTML = '';
+    const btnsDiv = document.getElementById('lang-buttons');
+    supported.forEach(l => {
+      const flag = langFlags[l] || '';
+      const opt = document.createElement('option'); opt.value = l; opt.textContent = (flag ? flag + ' ' : '') + l; sel.appendChild(opt);
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.innerText = (flag ? flag + ' ' : '') + l;
+      b.className = 'lang-btn';
+      b.title = l;
+      b.addEventListener('click', async () => {
+        const ta = document.getElementById('text');
+        const selText = (ta.selectionEnd > ta.selectionStart) ? ta.value.substring(ta.selectionStart, ta.selectionEnd) : ta.value;
+        await translateAndShow(selText, l);
+      });
+      btnsDiv.appendChild(b);
+    });
+
+    const btnContainer = document.getElementById('lang-buttons-container');
+    const ta = document.getElementById('text');
+    function showButtonsIfFocused() {
+      // show when textarea is focused or when user selects text
+      if (document.activeElement === ta) btnContainer.style.display = 'block';
+      document.getElementById('samples-container').style.display = 'block';
+    }
+    ta.addEventListener('focus', showButtonsIfFocused);
+    ta.addEventListener('mouseup', showButtonsIfFocused);
+    ta.addEventListener('keyup', showButtonsIfFocused);
+
+    function fallbackTranslate(text, language) {
+      // simple word-by-word lookup using localDict
+      const words = text.split(/\s+/).filter(Boolean);
+      const dict = localDict.filter(e => e.lang && e.lang.toLowerCase() === language.toLowerCase());
+      const map = {};
+      dict.forEach(e => { map[e.source.toLowerCase()] = e.target; });
+      const out = words.map(w => map[w.toLowerCase()] || w).join(' ');
+      return out;
+    }
+
+    async function translateAndShow(text, language) {
+      document.getElementById('out').textContent = 'Envoi...';
+      try {
+        const r = await fetch('/translate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text, language })
+        });
+        if (!r.ok) throw new Error('backend error');
+        const j = await r.json();
+        document.getElementById('out').textContent = JSON.stringify(j, null, 2);
+      } catch (err) {
+        const fallback = fallbackTranslate(text, language);
+        if (fallback && fallback !== text) {
+          document.getElementById('out').textContent = JSON.stringify({ status: 'fallback', translation: fallback }, null, 2);
+        } else {
+          document.getElementById('out').textContent = 'Erreur: '+err.message;
+        }
+      }
+    }
+
+    document.getElementById('f').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const ta = document.getElementById('text');
+      const text = (ta.selectionEnd > ta.selectionStart) ? ta.value.substring(ta.selectionStart, ta.selectionEnd) : ta.value;
+      const language = document.getElementById('language').value;
+      await translateAndShow(text, language);
+    });
+
+    // fetch sample phrases and populate selector
+    try {
+      const r = await fetch('/samples');
+      if (r.ok) {
+        const j = await r.json();
+        const sel = document.getElementById('sample-select');
+        if (j.samples && j.samples.length) {
+          j.samples.forEach(s => {
+            const o = document.createElement('option'); o.value = s; o.textContent = s; sel.appendChild(o);
+          });
+          document.getElementById('samples-container').style.display = 'block';
+        }
+      }
+    } catch (e) {}
+
+    document.getElementById('use-sample').addEventListener('click', () => {
+      const s = document.getElementById('sample-select').value;
+      if (s) document.getElementById('text').value = s;
+    });
+
+    // add simple styles for language buttons
+    const style = document.createElement('style');
+    style.textContent = `
+      .lang-btn { padding:.25rem .5rem; border:1px solid #d0d7de; border-radius:6px; background:#ffffff; cursor:pointer; box-shadow:0 1px 0 rgba(27,31,35,0.04); }
+      .lang-btn:hover { background:#f6f8fa; transform:translateY(-1px); }
+      .lang-btn:active { transform:translateY(0); }
+    `;
+    document.head.appendChild(style);
+  })();
   </script>
 </body>
 </html>

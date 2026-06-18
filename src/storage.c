@@ -1,8 +1,10 @@
 #include "storage.h"
 #include "sqlite3.h"
+#include "cJSON.h"
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <ctype.h>
 #include <string.h>
 
 static sqlite3 *g_db = NULL;
@@ -118,6 +120,64 @@ int save_translation_history(const char *source_text, const char *target_languag
     if (g_db == NULL || source_text == NULL || target_language == NULL || translated_text == NULL) {
         return 0;
     }
+    /* Resolve numeric language indices (e.g. "1", "12") into language names
+       by scanning the local JSONL language sources. This ensures history stores
+       readable language names even when callers pass numeric selections. */
+    char resolved_tgt[128];
+    resolved_tgt[0] = '\0';
+    int all_digits = 1;
+    for (size_t i = 0; target_language[i]; i++) {
+        if (target_language[i] < '0' || target_language[i] > '9') { all_digits = 0; break; }
+    }
+    if (all_digits && target_language[0] != '\0') {
+        /* Build language list from JSONL files */
+        const char *files[] = { "data/local_dictionary.jsonl", "data/vocabulary.jsonl" };
+        const int max_files = sizeof files / sizeof files[0];
+        const int max_langs = 256;
+        char *langs[max_langs];
+        int langs_len = 0;
+
+        for (int f = 0; f < max_files; f++) {
+            FILE *fp = fopen(files[f], "r");
+            if (!fp) continue;
+            char line[2048];
+            while (fgets(line, sizeof line, fp) != NULL) {
+                cJSON *root = cJSON_Parse(line);
+                if (!root) continue;
+                cJSON *lang = cJSON_GetObjectItem(root, "lang");
+                if (lang && cJSON_IsString(lang)) {
+                    char low[128];
+                    size_t i;
+                    for (i = 0; i + 1 < sizeof low && lang->valuestring[i]; i++) low[i] = (char)tolower((unsigned char)lang->valuestring[i]);
+                    low[i] = '\0';
+                    int found = 0;
+                    for (int k = 0; k < langs_len; k++) {
+                        if (strcmp(langs[k], low) == 0) { found = 1; break; }
+                    }
+                    if (!found && langs_len < max_langs) {
+                        langs[langs_len] = malloc(strlen(low) + 1);
+                        if (langs[langs_len]) strcpy(langs[langs_len], low);
+                        langs_len++;
+                    }
+                }
+                cJSON_Delete(root);
+            }
+            fclose(fp);
+        }
+
+        if (langs_len > 0) {
+            qsort(langs, langs_len, sizeof(char*), (int (*)(const void*, const void*)) strcmp);
+            int idx = atoi(target_language);
+            if (idx >= 1 && idx <= langs_len) {
+                strncpy(resolved_tgt, langs[idx-1], sizeof resolved_tgt - 1);
+                resolved_tgt[sizeof resolved_tgt - 1] = '\0';
+            }
+            for (int i = 0; i < langs_len; i++) free(langs[i]);
+        }
+    }
+
+    const char *bind_target = target_language;
+    if (resolved_tgt[0] != '\0') bind_target = resolved_tgt;
 
     const char *sql = "INSERT INTO translations (source_text, target_language, translated_text) VALUES (?, ?, ?);";
     sqlite3_stmt *stmt;
@@ -128,7 +188,7 @@ int save_translation_history(const char *source_text, const char *target_languag
     }
 
     sqlite3_bind_text(stmt, 1, source_text, -1, SQLITE_TRANSIENT);
-    sqlite3_bind_text(stmt, 2, target_language, -1, SQLITE_TRANSIENT);
+    sqlite3_bind_text(stmt, 2, bind_target, -1, SQLITE_TRANSIENT);
     sqlite3_bind_text(stmt, 3, translated_text, -1, SQLITE_TRANSIENT);
 
     rc = sqlite3_step(stmt);
@@ -184,7 +244,15 @@ int show_translation_history(void) {
         const char *tgt = (const char *)sqlite3_column_text(stmt, 2);
         const char *res = (const char *)sqlite3_column_text(stmt, 3);
 
-        printf("%d. [%s] %s -> %s: %s\n", ++count, ts ? ts : "", src ? src : "", tgt ? tgt : "", res ? res : "");
+        char display_tgt[128] = "";
+        if (tgt && tgt[0]) {
+            strncpy(display_tgt, tgt, sizeof display_tgt - 1);
+            display_tgt[sizeof display_tgt - 1] = '\0';
+            /* Capitalize first letter for nicer display */
+            if ((unsigned char)display_tgt[0]) display_tgt[0] = (char)toupper((unsigned char)display_tgt[0]);
+        }
+
+        printf("%d. [%s] %s -> %s: %s\n", ++count, ts ? ts : "", src ? src : "", display_tgt[0] ? display_tgt : (tgt ? tgt : ""), res ? res : "");
     }
     sqlite3_finalize(stmt);
 
@@ -245,7 +313,14 @@ int search_translation_history(const char *language) {
         const char *tgt = (const char *)sqlite3_column_text(stmt, 2);
         const char *res = (const char *)sqlite3_column_text(stmt, 3);
 
-        printf("%d. [%s] %s -> %s: %s\n", ++count, ts ? ts : "", src ? src : "", tgt ? tgt : "", res ? res : "");
+        char display_tgt[128] = "";
+        if (tgt && tgt[0]) {
+            strncpy(display_tgt, tgt, sizeof display_tgt - 1);
+            display_tgt[sizeof display_tgt - 1] = '\0';
+            if ((unsigned char)display_tgt[0]) display_tgt[0] = (char)toupper((unsigned char)display_tgt[0]);
+        }
+
+        printf("%d. [%s] %s -> %s: %s\n", ++count, ts ? ts : "", src ? src : "", display_tgt[0] ? display_tgt : (tgt ? tgt : ""), res ? res : "");
     }
     sqlite3_finalize(stmt);
 

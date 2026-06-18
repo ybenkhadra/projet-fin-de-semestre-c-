@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "name": "translation-demo",
+  "builds": [
+    { "src": "web/server.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/translate", "dest": "/web/server.js" },
+    { "src": "/(.*)", "dest": "/web/$1" }
+  ]
+}

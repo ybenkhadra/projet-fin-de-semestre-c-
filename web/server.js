@@ -4,6 +4,7 @@ const { spawn } = require('child_process');
 const path = require('path');
 
 const app = express();
+const fs = require('fs');
 app.use(bodyParser.json());
 
 // Path to the C CLI binary
@@ -32,6 +33,49 @@ app.post('/translate', (req, res) => {
     } catch (e) {
       return res.status(500).json({ status: 'error', message: 'invalid backend output', raw: out });
     }
+  });
+});
+
+// Serve a small local dictionary (data/local_dictionary.jsonl) as JSON
+app.get('/local-dictionary', (req, res) => {
+  const file = path.join(__dirname, '..', 'data', 'local_dictionary.jsonl');
+  fs.readFile(file, 'utf8', (err, data) => {
+    if (err) return res.status(500).json({ status: 'error', message: 'could not read local dictionary' });
+    const lines = data.split(/\r?\n/).filter(Boolean);
+    const parsed = lines.map((l) => {
+      try { return JSON.parse(l); } catch (e) { return null; }
+    }).filter(Boolean);
+    return res.json({ status: 'success', entries: parsed });
+  });
+});
+
+// Return a deduplicated list of supported languages from the local dictionary
+app.get('/languages', (req, res) => {
+  const file = path.join(__dirname, '..', 'data', 'local_dictionary.jsonl');
+  fs.readFile(file, 'utf8', (err, data) => {
+    if (err) return res.status(500).json({ status: 'error', message: 'could not read local dictionary' });
+    const lines = data.split(/\r?\n/).filter(Boolean);
+    const langs = new Set();
+    lines.forEach((l) => {
+      try {
+        const obj = JSON.parse(l);
+        if (obj && obj.lang) langs.add(String(obj.lang));
+      } catch (e) {
+        // ignore
+      }
+    });
+    const arr = Array.from(langs).sort((a,b) => a.localeCompare(b));
+    return res.json({ status: 'success', languages: arr, count: arr.length });
+  });
+});
+
+// Serve sample sentences for quick demos
+app.get('/samples', (req, res) => {
+  const file = path.join(__dirname, '..', 'data', 'sample_sentences.txt');
+  fs.readFile(file, 'utf8', (err, data) => {
+    if (err) return res.status(500).json({ status: 'error', message: 'could not read samples' });
+    const lines = data.split(/\r?\n/).filter(Boolean);
+    return res.json({ status: 'success', samples: lines });
   });
 });
 

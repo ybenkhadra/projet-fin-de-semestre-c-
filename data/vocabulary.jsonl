@@ -10,3 +10,551 @@
 {"timestamp":"2026-06-18 00:00:00","source":"world","target":"mondo","lang":"italiano"}
 {"timestamp":"2026-06-18 00:00:00","source":"hello","target":"مرحبا","lang":"arabe"}
 {"timestamp":"2026-06-18 00:00:00","source":"world","target":"العالم","lang":"arabe"}
+{"timestamp":"2026-06-18 12:40:00","source":"i","target":"jag","lang":"swedish"}
+{"timestamp":"2026-06-18 12:40:00","source":"love","target":"älskar","lang":"swedish"}
+{"timestamp":"2026-06-18 12:40:00","source":"china","target":"Kina","lang":"swedish"}
+{"timestamp":"2026-06-18 12:45:00","source":"i","target":"eu","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:45:00","source":"love","target":"amo","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:45:00","source":"food","target":"comida","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"bonjour","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hola","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hallo","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"ciao","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hej","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"olá","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"مرحبا","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"こんにちは","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"你好","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"नमस्ते","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"merci","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"gracias","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"danke","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"grazie","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"tack","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"obrigado","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"شكرا","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"ありがとう","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"谢谢","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"धन्यवाद","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"oui","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"non","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"sí","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"no","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"ja","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"nein","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"s'il vous plaît","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"por favor","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"per favore","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"good morning","target":"bonjour","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"good night","target":"bonne nuit","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"how are you","target":"comment ça va","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"i love you","target":"je t'aime","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"i love you","target":"te quiero","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"i love you","target":"ich liebe dich","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"i love you","target":"ti amo","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"eau","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"nourriture","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"bathroom","target":"toilettes","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"ami","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"beau","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"portuguese_food","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"spanish_friend","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"swedish_water","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hindi_hello","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"chinese_beautiful","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"spanish_friend","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"deutsch_water","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"arabe_water","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"chinese_no","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"swedish_hello","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"deutsch_friend","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"francais_thank_you","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"spanish_thank_you","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"deutsch_water","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"italiano_water","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"deutsch_hello","lang":"deutsch"}
+{"timestamp":"2026-06-18 13:00:00","source":"this is my end of year project","target":"Este e o meu projeto de fim de ano.","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"deutsch_yes","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"deutsch_please","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"deutsch_yes","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"chinese_world","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"chinese_friend","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"italiano_food","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"portuguese_world","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"portuguese_world","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"deutsch_world","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"spanish_please","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"swedish_no","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"portuguese_water","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"swedish_food","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"japanese_beautiful","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hindi_hello","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"deutsch_no","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"italiano_hello","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"spanish_no","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"japanese_world","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hindi_hello","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"spanish_please","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"arabe_food","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"swedish_no","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"arabe_hello","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"japanese_world","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"swedish_hello","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"swedish_please","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"arabe_thank_you","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"arabe_food","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"chinese_water","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"chinese_thank_you","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"deutsch_please","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"portuguese_food","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"japanese_please","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"arabe_water","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"swedish_water","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"spanish_food","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"deutsch_water","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"japanese_food","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"chinese_food","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"spanish_thank_you","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"portuguese_food","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"chinese_yes","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"deutsch_water","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"japanese_beautiful","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"japanese_no","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"swedish_hello","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"hindi_please","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"portuguese_friend","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"arabe_world","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"italiano_yes","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"spanish_no","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"italiano_friend","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"francais_water","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"hindi_please","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"deutsch_food","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"francais_friend","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"deutsch_food","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"chinese_no","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"hindi_thank_you","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"arabe_no","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"francais_food","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"hindi_world","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"arabe_thank_you","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"japanese_thank_you","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"hindi_yes","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"swedish_water","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"italiano_friend","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"francais_world","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"francais_friend","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"arabe_beautiful","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"italiano_beautiful","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"italiano_beautiful","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"francais_friend","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"portuguese_world","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"japanese_beautiful","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"arabe_friend","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"italiano_thank_you","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"chinese_world","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"spanish_hello","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"francais_water","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"swedish_beautiful","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"deutsch_beautiful","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"portuguese_water","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"chinese_hello","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"francais_please","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"deutsch_yes","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"chinese_world","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"japanese_friend","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"deutsch_food","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"deutsch_water","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"francais_water","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"hindi_thank_you","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"arabe_yes","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"arabe_hello","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"deutsch_water","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"francais_please","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"italiano_water","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"deutsch_water","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"swedish_please","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"chinese_hello","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"spanish_food","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"japanese_water","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"francais_please","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"spanish_yes","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"italiano_hello","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"chinese_no","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"italiano_food","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"spanish_friend","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"japanese_thank_you","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"swedish_please","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"portuguese_thank_you","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"chinese_world","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"spanish_world","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"swedish_thank_you","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"spanish_world","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"spanish_beautiful","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"arabe_thank_you","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"swedish_friend","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"francais_yes","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"italiano_water","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"portuguese_no","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"swedish_friend","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"francais_food","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"swedish_food","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"chinese_friend","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"italiano_beautiful","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"hindi_water","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"japanese_hello","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"hindi_water","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"italiano_water","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"hindi_thank_you","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"swedish_thank_you","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"japanese_water","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"hindi_no","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"deutsch_beautiful","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"deutsch_food","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"chinese_food","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"japanese_water","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"portuguese_friend","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"japanese_water","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"portuguese_beautiful","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"francais_thank_you","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"japanese_thank_you","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"chinese_beautiful","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"portuguese_no","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"chinese_friend","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"arabe_water","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"spanish_please","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"japanese_world","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"chinese_please","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"chinese_hello","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"francais_beautiful","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"arabe_yes","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"portuguese_food","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"spanish_please","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"swedish_beautiful","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"swedish_no","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"chinese_food","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"chinese_thank_you","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"spanish_yes","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"francais_thank_you","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"francais_beautiful","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"arabe_yes","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"spanish_beautiful","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"deutsch_beautiful","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"francais_friend","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"chinese_please","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"japanese_beautiful","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"italiano_friend","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"swedish_please","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"portuguese_yes","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"arabe_world","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"swedish_friend","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"italiano_world","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"chinese_yes","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"hindi_yes","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"japanese_please","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"chinese_yes","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"chinese_please","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"arabe_no","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"japanese_beautiful","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"swedish_thank_you","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"hindi_world","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"francais_yes","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"deutsch_food","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"spanish_yes","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"deutsch_friend","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"hindi_yes","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"italiano_please","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"japanese_food","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"francais_beautiful","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"portuguese_no","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"swedish_water","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"italiano_food","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"chinese_no","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"spanish_friend","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"swedish_please","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"deutsch_beautiful","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"hindi_food","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"chinese_no","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"deutsch_no","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"hindi_world","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"francais_world","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"francais_water","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"francais_friend","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"chinese_no","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"deutsch_no","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"hindi_world","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"swedish_friend","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"hindi_water","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"deutsch_please","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"japanese_hello","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"deutsch_no","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"spanish_hello","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"spanish_hello","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"japanese_friend","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"deutsch_please","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"arabe_beautiful","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"arabe_food","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"japanese_water","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"japanese_please","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"italiano_friend","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"chinese_food","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"spanish_no","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"arabe_food","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"italiano_yes","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"hindi_water","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"deutsch_please","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"hindi_beautiful","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"deutsch_hello","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"spanish_food","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"portuguese_yes","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"arabe_friend","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"portuguese_yes","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"chinese_food","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"hindi_world","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"italiano_friend","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"swedish_thank_you","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"hindi_no","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"spanish_yes","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"francais_friend","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"deutsch_world","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"chinese_world","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"japanese_no","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"chinese_food","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"swedish_food","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"chinese_friend","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"portuguese_thank_you","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"deutsch_food","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"francais_please","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"hindi_no","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"italiano_beautiful","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"hindi_yes","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"spanish_beautiful","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"chinese_hello","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"arabe_water","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"chinese_water","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"chinese_yes","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"japanese_world","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"deutsch_hello","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"spanish_no","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"portuguese_water","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"swedish_please","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"hindi_please","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"japanese_thank_you","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"swedish_hello","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"chinese_friend","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"deutsch_food","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"chinese_water","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"italiano_beautiful","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"japanese_please","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"japanese_please","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"japanese_world","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"japanese_friend","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"spanish_hello","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"spanish_friend","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"hindi_thank_you","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"japanese_friend","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"portuguese_yes","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"portuguese_no","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"chinese_beautiful","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"francais_food","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"chinese_please","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"japanese_thank_you","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"hindi_please","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"spanish_no","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"italiano_water","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"hindi_water","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"italiano_hello","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"francais_thank_you","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"spanish_thank_you","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"swedish_food","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"chinese_food","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"portuguese_beautiful","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"spanish_yes","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"hindi_beautiful","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"francais_please","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"portuguese_thank_you","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"portuguese_friend","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"swedish_food","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"italiano_thank_you","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"spanish_thank_you","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"hindi_thank_you","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"chinese_hello","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"arabe_hello","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"japanese_please","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"swedish_food","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"spanish_thank_you","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"japanese_friend","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"hindi_yes","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"portuguese_friend","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"deutsch_hello","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"spanish_friend","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"japanese_food","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"italiano_no","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"francais_thank_you","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"arabe_thank_you","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"portuguese_thank_you","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hindi_hello","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"deutsch_world","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"japanese_beautiful","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"francais_friend","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"spanish_hello","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"arabe_food","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"japanese_food","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"japanese_thank_you","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"portuguese_thank_you","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"italiano_no","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"portuguese_yes","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"portuguese_yes","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"spanish_water","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"italiano_friend","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"italiano_thank_you","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"italiano_water","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"spanish_food","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"italiano_no","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"hindi_friend","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"japanese_friend","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"arabe_yes","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"hindi_water","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"japanese_food","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hindi_hello","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"swedish_friend","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"japanese_beautiful","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"portuguese_food","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"japanese_world","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"francais_no","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"spanish_hello","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"francais_beautiful","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"italiano_no","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"japanese_hello","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"japanese_yes","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"italiano_hello","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"francais_yes","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"hindi_no","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"hindi_hello","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"japanese_world","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"chinese_yes","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"swedish_yes","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"italiano_no","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"japanese_friend","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"francais_water","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"arabe_water","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"italiano_hello","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"portuguese_water","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"arabe_water","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"japanese_hello","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"swedish_beautiful","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"hindi_water","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"deutsch_yes","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"spanish_no","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"arabe_world","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"deutsch_beautiful","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"portuguese_thank_you","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"portuguese_water","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"deutsch_thank_you","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"italiano_please","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"chinese_no","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"japanese_no","lang":"japanese"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"chinese_yes","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"spanish_beautiful","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"spanish_water","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"arabe_world","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"arabe_please","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"francais_hello","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"italiano_hello","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"deutsch_no","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"arabe_hello","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"italiano_beautiful","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"arabe_thank_you","lang":"arabe"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"italiano_world","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"no","target":"deutsch_no","lang":"deutsch"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"swedish_water","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"water","target":"spanish_water","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"swedish_world","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"food","target":"spanish_food","lang":"spanish"}
+{"timestamp":"2026-06-18 12:59:23","source":"friend","target":"swedish_friend","lang":"swedish"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"chinese_hello","lang":"chinese"}
+{"timestamp":"2026-06-18 12:59:23","source":"please","target":"portuguese_please","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"thank you","target":"hindi_thank_you","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"world","target":"francais_world","lang":"francais"}
+{"timestamp":"2026-06-18 12:59:23","source":"yes","target":"italiano_yes","lang":"italiano"}
+{"timestamp":"2026-06-18 12:59:23","source":"beautiful","target":"hindi_beautiful","lang":"hindi"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"portuguese_hello","lang":"portuguese"}
+{"timestamp":"2026-06-18 12:59:23","source":"hello","target":"chinese_hello","lang":"chinese"}

@@ -9,3 +9,432 @@
 {"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"mondo","lang":"italiano"}
 {"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"مرحبا","lang":"arabe"}
 {"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"العالم","lang":"arabe"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"olá","lang":"portuguese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"mundo","lang":"portuguese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"привет","lang":"russian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"мир","lang":"russian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"你好","lang":"chinese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"世界","lang":"chinese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"こんにちは","lang":"japanese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"世界","lang":"japanese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"안녕하세요","lang":"korean"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"세계","lang":"korean"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"नमस्ते","lang":"hindi"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"दुनिया","lang":"hindi"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"merhaba","lang":"turkish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"dünya","lang":"turkish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"hallo","lang":"dutch"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"wereld","lang":"dutch"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"hej","lang":"swedish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"världen","lang":"swedish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"cześć","lang":"polish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"świat","lang":"polish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"γειά","lang":"greek"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"κόσμος","lang":"greek"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"xin chào","lang":"vietnamese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"thế giới","lang":"vietnamese"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"สวัสดี","lang":"thai"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"โลก","lang":"thai"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"שלום","lang":"hebrew"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"עולם","lang":"hebrew"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"سلام","lang":"farsi"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"جهان","lang":"farsi"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"হ্যালো","lang":"bengali"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"পৃথিবী","lang":"bengali"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"ہیلو","lang":"urdu"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"دنیا","lang":"urdu"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"hei","lang":"norwegian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"verden","lang":"norwegian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"hei","lang":"finnish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"maailma","lang":"finnish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"szia","lang":"hungarian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"világ","lang":"hungarian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"salut","lang":"romanian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"lume","lang":"romanian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"halo","lang":"indonesian"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"dunia","lang":"indonesian"}
+{"timestamp":"2026-06-18T12:30:00Z","source":"good morning","target":"bonjour","lang":"francais"}
+{"timestamp":"2026-06-18T12:30:00Z","source":"where is the bathroom","target":"¿Dónde está el baño?","lang":"spanish"}
+{"timestamp":"2026-06-18T12:30:00Z","source":"i am amine","target":"Ben Amine","lang":"turkish"}
+{"timestamp":"2026-06-18T12:30:00Z","source":"nice to meet you","target":"Freut mich","lang":"deutsch"}
+{"timestamp":"2026-06-18T12:30:00Z","source":"water","target":"eau","lang":"francais"}
+{"timestamp":"2026-06-18T12:30:00Z","source":"beautiful","target":"bello","lang":"italiano"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"good","target":"bon","lang":"francais"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"morning","target":"matin","lang":"francais"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"where","target":"dónde","lang":"spanish"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"bathroom","target":"baño","lang":"spanish"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"i","target":"Ben","lang":"turkish"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"nice","target":"schön","lang":"deutsch"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"meet","target":"treffen","lang":"deutsch"}
+{"timestamp":"2026-06-18T12:35:00Z","source":"you","target":"dich","lang":"deutsch"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"good morning","target":"bonjour","lang":"french"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"good","target":"bon","lang":"french"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"morning","target":"matin","lang":"french"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"hello","target":"bonjour","lang":"french"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"water","target":"eau","lang":"french"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"beautiful","target":"bello","lang":"italian"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"where","target":"dónde","lang":"spanish"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"bathroom","target":"baño","lang":"spanish"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"i","target":"Ben","lang":"turkish"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"i am amine","target":"Ben Amine","lang":"turkish"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"nice to meet you","target":"Freut mich","lang":"german"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"nice","target":"schön","lang":"german"}
+{"timestamp":"2026-06-18T12:36:00Z","source":"meet","target":"treffen","lang":"german"}
+{"timestamp":"2026-06-18T12:50:00Z","source":"this is my end of year project","target":"Este é o meu projeto de fim de ano.","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"hello","target":"hello","lang":"english"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"goodbye","lang":"english"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"please","lang":"english"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"thank you","lang":"english"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"yes","lang":"english"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"no","lang":"english"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"au revoir","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"s'il vous plaît","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"merci","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"oui","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"non","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"excusez-moi","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"comment allez-vous","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"je t'aime","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"nourriture","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"boisson","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"homme","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"femme","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"ami","lang":"francais"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"adiós","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"por favor","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"gracias","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"sí","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"no","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"disculpe","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"¿cómo estás?","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"te quiero","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"comida","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"bebida","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"hombre","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"mujer","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"amigo","lang":"spanish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"adeus","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"por favor","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"obrigado","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"sim","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"não","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"desculpe-me","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"como você está","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"eu te amo","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"comida","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"bebida","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"homem","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"mulher","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"amigo","lang":"portuguese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"auf wiedersehen","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"bitte","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"danke","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ja","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"nein","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"entschuldigen Sie","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"wie geht es dir","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"ich liebe dich","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"essen","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"getränk","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"mann","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"frau","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"freund","lang":"deutsch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"arrivederci","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"per favore","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"grazie","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"sì","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"no","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"scusi","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"come stai","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"ti amo","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"cibo","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"bevanda","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"uomo","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"donna","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"amico","lang":"italiano"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"hoşça kalın","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"lütfen","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"teşekkür ederim","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"evet","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"hayır","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"affedersiniz","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"nasılsınız","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"seni seviyorum","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"yemek","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"içki","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"erkek","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"kadın","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"arkadaş","lang":"turkish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"adjö","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"tack","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"tack","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ja","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"nej","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"ursäkt","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"hur mår du","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"jag älskar dig","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"mat","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"dryck","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"man","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"kvinna","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"vän","lang":"swedish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"وداعا","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"من فضلك","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"شكرا","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"نعم","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"لا","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"عذرا","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"كيف حالك","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"أنا أحبك","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"طعام","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"شراب","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"رجل","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"امرأة","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"صديق","lang":"arabe"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"до свидания","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"пожалуйста","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"спасибо","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"да","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"нет","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"извините","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"как дела","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"я тебя люблю","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"еда","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"напиток","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"мужчина","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"женщина","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"друг","lang":"russian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"再见","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"请","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"谢谢","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"是","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"不是","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"对不起","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"你好吗","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"我爱你","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"食物","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"饮料","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"男人","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"女人","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"朋友","lang":"chinese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"さようなら","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"お願いします","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"ありがとう","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"はい","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"いいえ","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"すみません","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"元気ですか","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"愛してる","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"食べ物","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"飲み物","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"男性","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"女性","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"友達","lang":"japanese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"안녕히 가세요","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"부탁합니다","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"감사합니다","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"네","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"아니오","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"실례합니다","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"안녕하세요","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"사랑합니다","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"음식","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"음료","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"남자","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"여자","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"친구","lang":"korean"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"अलविदा","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"कृपया","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"धन्यवाद","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"हाँ","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"नहीं","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"माफ करें","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"आप कैसे हैं","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"मैं तुमसे प्यार करता हूँ","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"भोजन","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"पेय","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"आदमी","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"महिला","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"मित्र","lang":"hindi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"tot ziens","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"alstublieft","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"dank u wel","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ja","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"nee","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"neem me niet kwalijk","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"hoe gaat het","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"ik hou van je","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"voedsel","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"drank","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"man","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"vrouw","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"vriend","lang":"dutch"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"do widzenia","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"proszę","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"dziękuję","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"tak","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"nie","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"przepraszam","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"jak się masz","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"kocham cię","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"jedzenie","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"napój","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"mężczyzna","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"kobieta","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"przyjaciel","lang":"polish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"αντίο","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"παρακαλώ","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"ευχαριστώ","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ναι","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"όχι","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"συγγνώμη","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"πως είσαι","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"σ'αγαπώ","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"φαγητό","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"ποτό","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"άνδρας","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"γυναίκα","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"φίλος","lang":"greek"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"tạm biệt","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"vui lòng","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"cảm ơn","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"có","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"không","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"xin lỗi","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"bạn khỏe không","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"tôi yêu bạn","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"thức ăn","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"đồ uống","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"người đàn ông","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"người phụ nữ","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"bạn","lang":"vietnamese"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"ลาก่อน","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"กรุณา","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"ขอบคุณ","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ใช่","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"ไม่ใช่","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"ขอโทษ","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"สบายดีหรือ","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"ฉันรักเธอ","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"อาหาร","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"เครื่องดื่ม","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"ชาย","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"หญิง","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"เพื่อน","lang":"thai"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"להתראות","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"בבקשה","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"תודה","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"כן","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"לא","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"סליחה","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"מה שלומך","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"אני אוהב אותך","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"אוכל","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"משקה","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"גבר","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"אישה","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"חבר","lang":"hebrew"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"خدانگهدار","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"لطفا","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"تشکر","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"بلی","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"خیر","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"ببخشید","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"شما چطور می","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"من تو را دوست دارم","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"غذا","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"نوشیدنی","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"مرد","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"زن","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"دوست","lang":"farsi"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"বিদায়","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"অনুগ্রহ করে","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"ধন্যবাদ","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"হ্যাঁ","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"না","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"ক্ষমা করুন","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"আপনি কেমন আছেন","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"আমি তোমাকে ভালোবাসি","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"খাদ্য","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"পানীয়","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"পুরুষ","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"মহিলা","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"বন্ধু","lang":"bengali"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"الوداع","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"براہ کرم","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"شکریہ","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ہاں","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"نہیں","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"معافی","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"آپ کیسے ہو","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"میں تمہیں پیار کرتا ہوں","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"کھانا","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"مشروب","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"آدمی","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"عورت","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"دوست","lang":"urdu"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"adjø","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"vær så snill","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"takk","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ja","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"nei","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"unnskyld","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"hvordan går det","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"jeg elsker deg","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"mat","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"drikke","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"mann","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"kvinne","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"venn","lang":"norwegian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"hyvästi","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"ole hyvä","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"kiitos","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"kyllä","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"ei","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"anteeksi","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"kuinka voit","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"minä rakastan sinua","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"ruoka","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"juoma","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"mies","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"nainen","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"ystävä","lang":"finnish"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"viszlát","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"kérlek","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"köszönöm","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"igen","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"nem","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"bocsánat","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"hogy vagy","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"szeretlek","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"étel","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"ital","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"férfi","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"nő","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"barát","lang":"hungarian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"la revedere","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"vă rog","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"mulțumesc","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"da","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"nu","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"scuze","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"cum te simți","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"te iubesc","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"mâncare","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"băutură","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"bărbat","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"femeie","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"prieten","lang":"romanian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"goodbye","target":"sampai jumpa","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"please","target":"silakan","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"thank you","target":"terima kasih","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"yes","target":"ya","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"no","target":"tidak","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"excuse me","target":"maaf","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"how are you","target":"apa kabar","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"i love you","target":"aku mencintaimu","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"food","target":"makanan","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"drink","target":"minuman","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"man","target":"pria","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"woman","target":"wanita","lang":"indonesian"}
+{"timestamp":"2026-06-18T13:40:03Z","source":"friend","target":"teman","lang":"indonesian"}

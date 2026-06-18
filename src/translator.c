@@ -5,6 +5,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
+#include <stdlib.h>
 
 static double g_last_confidence = 0.0;
 
@@ -87,6 +88,42 @@ int translate_text(const char *text, const char *target_language, char *output, 
     if (!success) {
         fprintf(stderr, "Failed to save to database\n");
         return 0;
+    }
+
+    /* Optional auto-learning: extract simple aligned word pairs and add to vocabulary
+       Controlled by env var AUTO_LEARN=1 or via CLI flag that sets the env var. */
+    const char *auto_learn = getenv("AUTO_LEARN");
+    if (auto_learn && strcmp(auto_learn, "1") == 0) {
+        /* crude tokenization by spaces, align by position */
+        char srccpy[1024];
+        char tgtcpy[1024];
+        strncpy(srccpy, text, sizeof srccpy - 1);
+        strncpy(tgtcpy, output, sizeof tgtcpy - 1);
+        srccpy[sizeof srccpy - 1] = '\0';
+        tgtcpy[sizeof tgtcpy - 1] = '\0';
+
+        /* simple split into tokens */
+        char *s_tok = strtok(srccpy, " \t\n\r.,;:!\"'()-");
+        char *t_tok = strtok(tgtcpy, " \t\n\r.,;:!\"'()-");
+        while (s_tok && t_tok) {
+            /* lowercase copies */
+            char s_low[256];
+            char t_low[256];
+            size_t i;
+            for (i = 0; i + 1 < sizeof s_low && s_tok[i]; i++) s_low[i] = (char)tolower((unsigned char)s_tok[i]);
+            s_low[i] = '\0';
+            for (i = 0; i + 1 < sizeof t_low && t_tok[i]; i++) t_low[i] = (char)tolower((unsigned char)t_tok[i]);
+            t_low[i] = '\0';
+
+            /* only add if not present already */
+            char existing[256];
+            if (!local_dictionary_lookup(s_low, target_language, existing, sizeof existing)) {
+                add_vocabulary(s_low, t_low);
+            }
+
+            s_tok = strtok(NULL, " \t\n\r.,;:!\"'()-");
+            t_tok = strtok(NULL, " \t\n\r.,;:!\"'()-");
+        }
     }
 
     return 1;

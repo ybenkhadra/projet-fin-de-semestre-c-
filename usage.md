@@ -71,6 +71,50 @@ Tapez le numéro de l'option désirée et appuyez sur Entrée.
    - Accepte n'importe quel nom de langue
    - Exemples: `francais`, `english`, `spanish`, `deutsch`, `italiano`
 
+Hugging Face usage
+-------------------
+
+To use Hugging Face's API, get a free API token at https://huggingface.co/settings/tokens and set it in PowerShell:
+
+```
+$env:HUGGINGFACE_API_KEY="YOUR_KEY"
+$env:TRANSLATION_API_MODE="huggingface"
+# Optionally choose a model
+$env:TRANSLATION_HF_MODEL="Helsinki-NLP/opus-mt-en-fr"
+.\bin\app.exe --translate "Hello world" francais
+```
+
+Force dictionary-only mode
+--------------------------
+
+If you want the app to always use the local dictionary and never call external APIs, set the env var or use the CLI flag:
+
+```
+# PowerShell
+$env:DICT_ONLY="1"
+.\bin\app.exe --translate "Hello world" francais
+
+# Or use CLI flag
+.\bin\app.exe --dict-only --translate "Hello world" francais
+```
+
+LibreTranslate usage
+--------------------
+
+You can self-host LibreTranslate locally with Docker:
+
+```
+docker run -d -p 5000:5000 libretranslate/libretranslate
+```
+
+Then point the app at your instance (no API key needed by default):
+
+```
+$env:LIBRETRANSLATE_URL="http://localhost:5000"
+$env:TRANSLATION_API_MODE="libre"
+.\bin\app.exe --translate "Hello world" francais
+```
+
 4. **(Supprimé)**: Le concept de "style" a été retiré. L'application produit une seule traduction contextuelle.
 
 ### Résultat

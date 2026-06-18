@@ -1,0 +1,5 @@
+Hello world
+The quick brown fox jumps over the lazy dog
+How are you today?
+I love programming
+Goodbye and take care
