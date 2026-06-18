@@ -1,0 +1,13 @@
+{
+  "name": "translation-web-wrapper",
+  "version": "0.1.0",
+  "description": "Small Express wrapper to call the C backend and provide a web UI for demos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  }
+}

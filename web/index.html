@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demo: Assistant de traduction</title>
+  <style>body{font-family:Arial;margin:2rem}label{display:block;margin-top:.5rem}</style>
+  </head>
+<body>
+  <h1>Assistant de traduction — Demo</h1>
+  <form id="f">
+    <label>Texte <textarea id="text" rows="3" cols="60">Hello world</textarea></label>
+    <label>Langue <input id="language" value="francais"></label>
+    <!-- Style selection removed: translations are single contextual output -->
+    <button type="submit">Traduire (demo)</button>
+  </form>
+  <pre id="out" style="background:#f5f5f5;padding:1rem;margin-top:1rem"></pre>
+
+  <script>
+  document.getElementById('f').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const text = document.getElementById('text').value;
+    const language = document.getElementById('language').value;
+    // style removed
+    document.getElementById('out').textContent = 'Envoi...';
+    try {
+      const r = await fetch('/translate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text, language })
+      });
+      const j = await r.json();
+      document.getElementById('out').textContent = JSON.stringify(j, null, 2);
+    } catch (err) {
+      document.getElementById('out').textContent = 'Erreur: '+err.message;
+    }
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+curl.exe -s -X POST "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=REDACTED" -H "Content-Type: application/json" -d @data/temp_payload.json

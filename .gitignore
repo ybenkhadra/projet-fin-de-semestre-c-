@@ -1,0 +1,36 @@
+# Build artifacts
+bin/
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Logs
+*.log
+logs/
+
+# Database
+data/local.db
+data/*.db
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+temp/
+tmp/
+*.tmp

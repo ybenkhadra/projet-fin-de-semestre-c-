@@ -1,0 +1,11 @@
+{"timestamp":"2026-06-17T00:00:00Z","source":"hello","target":"bonjour","lang":"francais"}
+{"timestamp":"2026-06-17T00:00:00Z","source":"world","target":"monde","lang":"francais"}
+{"timestamp":"2026-06-17T00:00:00Z","source":"cat","target":"chat","lang":"francais"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"hola","lang":"spanish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"mundo","lang":"spanish"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"hallo","lang":"deutsch"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"welt","lang":"deutsch"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"ciao","lang":"italiano"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"mondo","lang":"italiano"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"hello","target":"مرحبا","lang":"arabe"}
+{"timestamp":"2026-06-18T00:00:00Z","source":"world","target":"العالم","lang":"arabe"}

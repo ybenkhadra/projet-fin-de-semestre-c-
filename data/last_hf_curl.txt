@@ -1,0 +1,1 @@
+curl.exe -s -X POST "https://api-inference.huggingface.co/models/Helsinki-NLP/opus-mt-en-fr" -H "Authorization: Bearer REDACTED" -H "Content-Type: application/json" -d @data/temp_payload.json

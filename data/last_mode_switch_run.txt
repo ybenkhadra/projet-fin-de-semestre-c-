@@ -1,0 +1,1 @@
+{"status":"success","text":"my dog is friendly","language":"spanish","translation":"mi perro es amigable"}

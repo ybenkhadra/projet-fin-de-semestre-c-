@@ -1,0 +1,1 @@
+curl.exe -s -X POST https://api.openai.com/v1/chat/completions -H "Authorization: Bearer REDACTED" -H "Content-Type: application/json" -d @data/temp_payload.json

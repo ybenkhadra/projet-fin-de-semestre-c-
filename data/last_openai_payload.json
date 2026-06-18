@@ -1,0 +1,1 @@
+{"model":"gpt-3.5-turbo","messages":[{"role":"system","content":"You are a translation assistant. Provide only the translated text, preserving format, without any extra text."},{"role":"user","content":"Translate the following text to francais: Hello world"}],"max_tokens":1000}
